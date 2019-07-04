@@ -1,4 +1,4 @@
-# Přehled témat INOS1
+## Přehled témat INOS1
 1. Úvod
 2. Přehled hardware
 3. Procesy a vlákna
@@ -9,3 +9,4 @@
 8. Správa souborů
 9. MP, RT a vestavěné systémy
 10. Design a bezpečnost
+## Podrobný obsah INOS1
