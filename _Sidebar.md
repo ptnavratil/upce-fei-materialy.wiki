@@ -1,4 +1,4 @@
-# Přehled témat
+# Přehled témat INOS1
 1. Úvod
 2. Přehled hardware
 3. Procesy a vlákna
